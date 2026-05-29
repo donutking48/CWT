@@ -1,0 +1,8 @@
+anthropic>=0.40
+openai>=1.30
+requests>=2.31
+beautifulsoup4>=4.12
+faiss-cpu>=1.8
+numpy>=1.26
+fastapi>=0.110
+uvicorn[standard]>=0.29
